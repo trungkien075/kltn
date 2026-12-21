@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5e65ed00-1a7f-446c-bff5-66f292e1d686" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExportToHTMLSettings">
+    <option name="OUTPUT_DIRECTORY" value="$PROJECT_DIR$/../kltn\exportToHTML" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000455511952628" />
+      <entry key="S2" value="1.135117261975136" />
+      <entry key="S5" value="1.8048967045798383" />
+      <entry key="S10" value="2.579207292385778" />
+      <entry key="S30" value="4.161165235368923" />
+      <entry key="S60" value="5.199007241103418" />
+      <entry key="M2" value="5.9708548575368985" />
+      <entry key="M5" value="6.55180775983604" />
+      <entry key="M10" value="6.769268826751198" />
+      <entry key="M15" value="6.844661312709608" />
+      <entry key="M30" value="6.921560534337421" />
+      <entry key="H1" value="6.9605856128683605" />
+      <entry key="H2" value="6.980243874769153" />
+      <entry key="H4" value="6.990109670792226" />
+      <entry key="D1" value="6.9983499052393165" />
+      <entry key="W1" value="6.999764230346329" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.4167889532703317E-22" />
+      <entry key="MS500" value="6.944740895889282E-5" />
+      <entry key="S2" value="0.1676378175084183" />
+      <entry key="S5" value="0.9955919944500569" />
+      <entry key="S10" value="1.9917970786905121" />
+      <entry key="S30" value="3.8813324671335074" />
+      <entry key="S60" value="5.038609949155356" />
+      <entry key="M2" value="5.8836977799656225" />
+      <entry key="M5" value="6.514936537805387" />
+      <entry key="M10" value="6.750464444476634" />
+      <entry key="M15" value="6.832040343979513" />
+      <entry key="M30" value="6.915206976551601" />
+      <entry key="H1" value="6.957397928832855" />
+      <entry key="H2" value="6.978647289149811" />
+      <entry key="H4" value="6.989310689903925" />
+      <entry key="D1" value="6.998216646005932" />
+      <entry key="W1" value="6.999745190965619" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MK4xJhBPAFwwu8gsRIeJ46ytpF" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.ServerLauncher.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.kltn [compile].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/HP/IdeaProjects/kltn&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Artifacts&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.projectsettings.compiler.annotationProcessors&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\HP\IdeaProjects\kltn" />
+      <recent name="C:\Users\HP\IdeaProjects\kltn\.idea" />
+      <recent name="C:\Users\HP\IdeaProjects\kltn\src\test\java" />
+      <recent name="C:\Users\HP\IdeaProjects\kltn\src\main\java\servlet" />
+      <recent name="C:\Users\HP\IdeaProjects\kltn\src\main\java\service" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\HP\IdeaProjects\kltn\src\main\resources\META-INF" />
+      <recent name="C:\Users\HP\IdeaProjects\kltn\src\main\resources" />
+      <recent name="C:\Users\HP\IdeaProjects\kltn\src\main\java\DAO" />
+      <recent name="C:\Users\HP\IdeaProjects\kltn\src\main\java" />
+      <recent name="C:\Users\HP\IdeaProjects\kltn\src\main" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-63390994e64e-intellij.indexing.shared.core-IU-262.8665.337" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.8665.337" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5e65ed00-1a7f-446c-bff5-66f292e1d686" name="Changes" comment="" />
+      <created>1795086173439</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795086173439</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

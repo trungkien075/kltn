@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng nhập · KPI CMC TS</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="login-page">
+    <div class="login-card">
+      <div class="brand">KPI · CMC TS</div>
+      <h1>Phần mềm quản lý và đánh giá KPI</h1>
+
+      <form id="loginForm" novalidate>
+        <div id="loginError"></div>
+        <div class="field">
+          <label for="username">Tên đăng nhập</label>
+          <input class="input" id="username" name="username" autocomplete="username" placeholder="nva" required>
+        </div>
+        <div class="field">
+          <label for="password">Mật khẩu</label>
+          <input class="input" id="password" name="password" type="password" autocomplete="current-password" placeholder="••••••••" required>
+        </div>
+        <div class="small muted">Quên mật khẩu: Liên hệ Bộ phận nhân sự để đặt lại.</div>
+        <button class="btn btn-primary" type="submit" id="btnLogin">Đăng nhập</button>
+      </form>
+
+      <div class="demo-hint hidden" id="demoHint">
+        Dữ liệu mẫu — mật khẩu <code>kpi12345</code>. Bấm để điền:
+        <code data-u="tttb">tttb</code> Nhân viên ·
+        <code data-u="nva">nva</code> Người quản lý ·
+        <code data-u="ntm">ntm</code> Bộ phận nhân sự ·
+        <code data-u="tvl">tvl</code> Ban lãnh đạo
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/kpi-rules.js"></script>
+  <script src="assets/js/mock.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script>
+    (function () {
+      const { $, callout, esc } = UI;
+      if (API.Auth.getToken() && API.Auth.getUser()) { location.href = 'index.html'; return; }
+
+      if (APP_CONFIG.USE_MOCK) {
+        $('#demoHint').classList.remove('hidden');
+        document.querySelectorAll('#demoHint [data-u]').forEach(c => c.onclick = () => {
+          $('#username').value = c.dataset.u;
+          $('#password').value = 'kpi12345';
+        });
+      }
+
+      $('#loginForm').addEventListener('submit', async e => {
+        e.preventDefault();
+        const username = $('#username').value.trim();
+        const password = $('#password').value;
+        const errBox = $('#loginError');
+        errBox.innerHTML = '';
+        if (!username || !password) {
+          errBox.innerHTML = callout('er', 'Vui lòng nhập tên đăng nhập và mật khẩu.');
+          return;
+        }
+        const btn = $('#btnLogin');
+        btn.disabled = true;
+        btn.textContent = 'Đang đăng nhập...';
+        try {
+          const res = await API.login(username, password);
+          API.Auth.save(res.token, res.user);
+          location.href = 'index.html';
+        } catch (err) {
+          errBox.innerHTML = callout('er', esc(err.message || 'Tên đăng nhập hoặc mật khẩu không đúng, hoặc tài khoản bị khóa.'));
+          btn.disabled = false;
+          btn.textContent = 'Đăng nhập';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
